@@ -38,9 +38,7 @@
 | --- | --- | --- |
 | **Development** | 웹·앱·AI 연동, 아키텍처·API·DB 설계, 오류 복구·성능 검증 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [ChatterPals](#project-chatterpals) · [Read & Lead](#project-read-and-lead) · [MadiMate](#project-madimate) |
 | **PM** | 문제·요구사항 정의, 사용자 여정·MVP·우선순위, 팀 실행·품질 기준 조율 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [KingCareer](#project-kingcareer) · [ChatterPals](#project-chatterpals) · [Read & Lead](#project-read-and-lead) · [MadiMate](#project-madimate) |
-| **BD** | 고객·포지셔닝·구독 모델·유입·B2B·파일럿 검증 설계 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [KingCareer](#project-kingcareer) |
-
-사업개발에서는 고객·포지셔닝·유입·파일럿 검증을 제품 실행과 연결하는 **GTM Engineering** 관점으로 접근합니다.
+| **BD** | 고객·포지셔닝·구독 모델·유입·B2B·파일럿 검증 설계, GTM Engineering | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [KingCareer](#project-kingcareer) |
 
 ---
 
