@@ -192,7 +192,7 @@
 
 ## Tech Stack
 
-주로 프로젝트에서 연결해 온 기술입니다. 전체 기술 분류와 프로젝트별 실행환경은 아래에서 확인할 수 있습니다.
+주로 프로젝트에서 연결해 온 기술입니다. 
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python">
@@ -205,7 +205,7 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker">
 </p>
 
-### 전체 기술 스택 보기 · 웹 포트폴리오와 동일한 9개 분류
+### 전체 기술 스택 보기
 
 ### Languages
 
