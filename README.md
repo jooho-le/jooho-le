@@ -179,7 +179,7 @@
 [GitHub](https://github.com/jooho-le/CMD_MadiMate)
 
 
-### Earlier Work · 기존 리드미의 다른 프로젝트
+### Earlier Work · 이외 프로젝트
 
 | Project | Description | Link |
 | --- | --- | --- |
