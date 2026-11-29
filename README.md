@@ -443,7 +443,7 @@
 
 | Channel | Link |
 | --- | --- |
-| Portfolio | [웹 포트폴리오](https://web-portfolio-nu-rosy.vercel.app/) |
+| Portfolio | [포트폴리오](https://web-portfolio-nu-rosy.vercel.app/) |
 | Phone | [010-6713-9102](tel:01067139102) |
 | Email | [wngh9696@naver.com](mailto:wngh9696@naver.com) |
 | GitHub | [github.com/jooho-le](https://github.com/jooho-le) |
