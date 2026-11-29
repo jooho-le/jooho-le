@@ -37,7 +37,7 @@
 | Role | Focus | Projects |
 | --- | --- | --- |
 | **Development** | 웹·앱·AI 연동, 아키텍처·API·DB 설계, 오류 복구·성능 검증 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [ChatterPals](#project-chatterpals) · [Read & Lead](#project-read-and-lead) · [MadiMate](#project-madimate) |
-| **PM** | 문제·요구사항 정의, 사용자 여정·MVP·우선순위, 팀 실행·품질 기준 조율 | 전체 프로젝트 |
+| **PM** | 문제·요구사항 정의, 사용자 여정·MVP·우선순위, 팀 실행·품질 기준 조율 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [KingCareer](#project-kingcareer) · [ChatterPals](#project-chatterpals) · [Read & Lead](#project-read-and-lead) · [MadiMate](#project-madimate) |
 | **BD** | 고객·포지셔닝·구독 모델·유입·B2B·파일럿 검증 설계 | [AIO](#project-aio) · [IsFAM](#project-isfam) · [OddTrip](#project-oddtrip) · [KingCareer](#project-kingcareer) |
 
 사업개발에서는 고객·포지셔닝·유입·파일럿 검증을 제품 실행과 연결하는 **GTM Engineering** 관점으로 접근합니다.
@@ -60,8 +60,7 @@
 
 <a name="project-aio"></a>
 
-<details>
-<summary><strong>AIO</strong> · 담당 역할과 구현 내용</summary>
+### AIO · 담당 역할과 구현 내용
 
 **2026.09 - 2026.11 · 기획·PM·사업개발 / Orchestrator·Agent·MCP 개발**
 
@@ -77,12 +76,10 @@
 
 [GitHub](https://github.com/jooho-le/A2A-agent-company)
 
-</details>
 
 <a name="project-isfam"></a>
 
-<details>
-<summary><strong>IsFAM</strong> · 담당 역할과 구현 내용</summary>
+### IsFAM · 담당 역할과 구현 내용
 
 **2026.06 - 2026.09 · 대표·PM·사업개발 / AI 서버·온디바이스 인증 파이프라인 설계·개발**
 
@@ -98,12 +95,10 @@
 
 [Voice Test](https://isfam.pages.dev/) · [AI GitHub (담당)](https://github.com/CatchFAM/IsFAM-ai) · [Android GitHub](https://github.com/CatchFAM/isfam-app) · [Backend GitHub](https://github.com/CatchFAM/IsFAM_BE)
 
-</details>
 
 <a name="project-oddtrip"></a>
 
-<details>
-<summary><strong>OddTrip</strong> · 담당 역할과 구현 내용</summary>
+### OddTrip · 담당 역할과 구현 내용
 
 **2026.04 - 2026.09 · 팀장·기획·PM·사업개발 설계 / 프론트엔드·백엔드·AI 연동 개발**
 
@@ -117,12 +112,10 @@
 
 [GitHub](https://github.com/jooho-le/OddTrip) · [Deploy](https://odd-trip.vercel.app/)
 
-</details>
 
 <a name="project-kingcareer"></a>
 
-<details>
-<summary><strong>KingCareer</strong> · 담당 역할과 구현 내용</summary>
+### KingCareer · 담당 역할과 구현 내용
 
 **2026.08 · 기획·PM·UI/UX·사업개발**
 
@@ -136,12 +129,10 @@
 
 [GitHub](https://github.com/jooho-le/KingCareer) · [Deploy](https://kingcareer.vercel.app/) · [Student App](https://kingcareer.vercel.app/app/)
 
-</details>
 
 <a name="project-chatterpals"></a>
 
-<details>
-<summary><strong>ChatterPals</strong> · 담당 역할과 구현 내용</summary>
+### ChatterPals · 담당 역할과 구현 내용
 
 **2025.09 - 2025.10 · 서비스 기획·UX / Chrome 확장·Vue 웹·FastAPI·DB 개발·배포**
 
@@ -155,12 +146,10 @@
 
 [GitHub](https://github.com/jooho-le/ChatterPals) · [Deploy](https://chatter-pals.vercel.app/)
 
-</details>
 
 <a name="project-read-and-lead"></a>
 
-<details>
-<summary><strong>Read &amp; Lead</strong> · 담당 역할과 구현 내용</summary>
+### Read &amp; Lead · 담당 역할과 구현 내용
 
 **2025.07 - 2025.09 · 서비스 기획·UX / React 웹·Capacitor 앱·API·DB 개발·배포**
 
@@ -174,12 +163,10 @@
 
 [GitHub](https://github.com/jooho-le/ReadANDLead) · [Deploy](https://read-and-lead-virid.vercel.app)
 
-</details>
 
 <a name="project-madimate"></a>
 
-<details>
-<summary><strong>MadiMate</strong> · 담당 역할과 구현 내용</summary>
+### MadiMate · 담당 역할과 구현 내용
 
 **2025.05 - 2025.05 · 서비스 기획·UX / React Native·Firebase·FastAPI·AI 요약 개발**
 
@@ -193,10 +180,8 @@
 
 [GitHub](https://github.com/jooho-le/CMD_MadiMate)
 
-</details>
 
-<details>
-<summary><strong>Earlier Work</strong> · 기존 리드미의 다른 프로젝트</summary>
+### Earlier Work · 기존 리드미의 다른 프로젝트
 
 | Project | Description | Link |
 | --- | --- | --- |
@@ -204,7 +189,6 @@
 | **MediScanner** | EfficientNet-V2-M·Grad-CAM 기반 피부 병변 분류 및 예측 해석 웹서비스 | [GitHub](https://github.com/jooho-le/MediScanner) |
 | **HYUGA** | 체육·건강 데이터 기반 운동 상태 분석과 휴식 추천 웹서비스 | [GitHub](https://github.com/jooho-le/Hyuga) · [Deploy](https://hyuga-service.web.app/) |
 
-</details>
 
 ---
 
@@ -223,8 +207,7 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker">
 </p>
 
-<details>
-<summary><strong>전체 기술 스택 보기</strong> · 웹 포트폴리오와 동일한 9개 분류</summary>
+### 전체 기술 스택 보기 · 웹 포트폴리오와 동일한 9개 분류
 
 ### Languages
 
@@ -329,7 +312,6 @@
   <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat&amp;logo=eslint&amp;logoColor=white" alt="ESLint">
 </p>
 
-</details>
 
 ---
 
@@ -430,8 +412,7 @@
 
 ## GitHub Activity
 
-<details>
-<summary><strong>Activity Dashboard</strong> · Stats / Languages / Streak / Contributions</summary>
+### Activity Dashboard · Stats / Languages / Streak / Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-phi.vercel.app/api?username=jooho-le&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=ffffff">
@@ -457,7 +438,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jooho-le&amp;bg_color=ffffff&amp;color=111111&amp;line=111111&amp;point=111111&amp;hide_border=true" alt="Public contribution activity graph" width="820">
 </picture>
 
-</details>
 
 ---
 
